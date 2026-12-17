@@ -18,6 +18,8 @@ bsdtar -xf "material_practica_P3.3 2026.7z" --strip-components 1
 
 Nothing of this practice is committed yet.
 
+Update (2026-12-16 / 2026-12-17): `Practica3.3_RNA_ES.ipynb` was expanded as a study copy (all 38 code cells commented and all 8 answers made much more explicit), leaving `Practica3.3_RNA 2026.ipynb` and `entrega/` untouched. The interactive-session test was completed on 2026-12-17 and saved in `test/Test_P3.3_resultado.jpg`. Everything (including `../README.md`) is committed and pushed to GitHub, and the local `Practica3.3/` folder was removed afterwards like the earlier practices.
+
 Files:
 - `Practica3.3_RNA 2026.ipynb`: the statement notebook, in **Galician**, with blank `### COMPLETA O SCRIPT ###` cells and the 8 questions. Its JSON is minified on one line (Colab format). The only change to it so far is the `norm_num` fix below.
 - `Practica3.3_RNA_ES.ipynb`: the Spanish working copy (2026-11-16), with the same 109 cells. Markdown, code comments, `print` strings and the plot labels `"precio"` and `'Ajuste correcto'` are translated. Data column names in code (`'prezo'`), identifiers, and the statement's `modelo_vivendas_3` typo are kept. Its code was checked token for token against the Galician notebook, and both runs give the same outputs. It is not submitted.

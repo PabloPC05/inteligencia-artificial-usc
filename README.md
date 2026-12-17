@@ -151,6 +151,42 @@ uv pip install -r requirements.txt
 
 Sin uv, con cualquier Python 3.13: `python3.13 -m venv .venv` y `.venv/bin/pip install -r requirements.txt`.
 
+## Práctica 3.3 — Redes Neuronales Artificiales (RNA)
+
+Aprendizaje supervisado con perceptrón multicapa (retropropagación) en scikit-learn, en un cuaderno guiado con 8 preguntas: regresión con `MLPRegressor` sobre el dataset de viviendas (*underfitting* sin normalizar, normalización min-max, *overfitting* con 53 neuronas, arquitecturas con varias capas ocultas y efecto del *learning rate*) y clasificación multiclase con `MLPClassifier` sobre dígitos manuscritos (`accuracy` y matriz de confusión).
+
+**Material del enunciado:**
+- `Practica3.3_RNA 2026.ipynb` traía el enunciado, en gallego, con celdas `COMPLETA O SCRIPT` y las 8 preguntas.
+- `vivendas.csv`: el mismo dataset de viviendas de las prácticas 3.1 y 3.2 (73 filas).
+- `dixitos.csv`: 2000 imágenes de dígitos manuscritos de 28×28 píxeles (785 columnas, sin cabecera).
+- `scikit_plot.py` y `rede-simple.png`: librería auxiliar para visualizar la red (`plotMLP`) e imagen del enunciado.
+- `P33.pdf`: diapositivas de teoría de la práctica.
+- `material_practica_P3.3 2026.7z`: archivo original del Campus Virtual sin modificar.
+
+**Mi trabajo:**
+- `Practica3.3_RNA 2026.ipynb`: el cuaderno entregado, en gallego, con las celdas `COMPLETA` rellenas y las respuestas a las 8 preguntas en español. La única línea modificada del código proporcionado es en `norm_num` (`df[columnas_numericas] = ...` en lugar de `df.loc[:, columnas_numericas] = ...`) para compatibilidad con pandas 3.x.
+- `Practica3.3_RNA_ES.ipynb`: copia de trabajo traducida al español, con todas las celdas de código comentadas y respuestas ampliadas para estudiar para el test. No se entregó.
+- `entrega/`: lo entregado en el Campus Virtual (`PARDO_COTOS_PABLO_RNA.ipynb` ejecutado, su exportación `.html` con imágenes embebidas y el `.zip` tal como se subió).
+- `test/Test_P3.3_resultado.jpg`: captura del test realizado en la sesión interactiva del 17 de diciembre de 2026.
+
+### Entorno en el que se hizo
+
+Mismo entorno que la Práctica 3.2 (CPython 3.13.18 en `Practica3.3/.venv/` creado con uv, pandas 3.1.1, NumPy 2.5.4, scikit-learn 1.9.1, matplotlib 3.10.9, SciPy 1.18.1, Jupyter 1.1.1 y nbconvert 7.17.2). La lista exacta de paquetes está en `Practica3.3/requirements.txt`.
+
+El `.venv/` no está en el repositorio porque se recrea con `requirements.txt`. La carpeta local `Practica3.3/` se borró del equipo el 17 de diciembre de 2026 tras comprobar que todo estaba subido a GitHub.
+
+### Cómo ejecutarlo
+
+Ejecuta el cuaderno desde `Practica3.3/` porque lee los `.csv`, `scikit_plot.py` y `rede-simple.png` por ruta relativa:
+
+```
+cd Practica3.3
+uv python install 3.13.18
+uv venv --python 3.13.18
+uv pip install -r requirements.txt
+.venv/bin/jupyter notebook "Practica3.3_RNA 2026.ipynb"
+```
+
 ## El entorno de Python
 
 `P0/.venv/` es el entorno virtual tal como lo usé, creado con uv en Windows con Python 3.11 (sin las cachés `__pycache__`). Solo funciona en Windows y con Python 3.11 instalado por uv en la misma ruta; en otro equipo, mejor recrearlo. VS Code lo usa como intérprete (`P0/.vscode/settings.json`).
